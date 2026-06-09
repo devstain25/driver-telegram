@@ -1,0 +1,48 @@
+{
+    "name": "wk-botman/driver-telegram",
+    "license": "MIT",
+    "description": "Telegram driver for BotMan",
+    "keywords": [
+        "Bot",
+        "BotMan",
+        "Telegram"
+    ],
+    "homepage": "http://github.com/botman/driver-telegram",
+    "authors": [
+        {
+            "name": "Marcel Pociot",
+            "email": "m.pociot@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.0",
+        "wk-botman/botman": "dev-main"
+    },
+    "require-dev": {
+        "illuminate/contracts": "~5.5.0",
+        "phpunit/phpunit": "~5.0",
+        "mockery/mockery": "dev-master",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "BotMan\\Drivers\\Telegram\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "cs": "php-cs-fixer fix"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "BotMan\\Drivers\\Telegram\\Providers\\TelegramServiceProvider"
+            ]
+        }
+    }
+}
